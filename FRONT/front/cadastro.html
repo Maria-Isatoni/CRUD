@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cadastrar</title>
+    <link rel="stylesheet" href="css/style.css">
+
+
+</head>
+<body>
+   
+   
+
+<div class="container">
+    <h1>Cadastro de Novos Produtos</h1>
+
+    <form action="http://localhost:3000/cadastrar_produto" method="post">
+
+        <label for="caixa_nome_produto">Nome do Produto</label>
+        <input type="text" id="caixa_nome_produto" name="caixa_nome_produto" required>
+        <br>
+        <br>
+        <label for="caixa_preco">Preço (R$)</label>
+        <input type="number" id="caixa_preco" name="caixa_preco" step="0.01" required>
+        <br>
+        <br>
+        <label for="caixa_marca">Marca</label>
+        <input type="text" id="caixa_marca" name="caixa_marca" required>
+        <br>
+        <br>
+        <label for="categoria">Categoria</label>
+        <select name="categoria" id="categoria" required>
+            <br>
+            <br>
+            <br>
+            <option value="">Escolha uma categoria</option>
+            <option value="blusas">Blusas</option>
+            <option value="chapeus">Chapéus</option>
+            <option value="botas">Botas</option>
+            <option value="calcas">Calças</option>
+            <option value="cintos">Cintos</option>
+        </select>
+            <br>
+            <br>
+        <fieldset>
+            <legend>Escolha uma opção de cor</legend>
+
+            <div class="opcao-cor">
+                <label for="cor_preto">Preto</label>
+                <input type="radio" name="cor" id="cor_preto" value="Preto" required>
+            </div>
+
+            <div class="opcao-cor">
+                <label for="cor_branco">Branco</label>
+                <input type="radio" name="cor" id="cor_branco" value="Branco">
+            </div>
+        </fieldset>
+            <br>
+            <br>
+        <label for="caixa_tamanho">Escolha o tamanho</label>
+        <select name="tamanho" id="caixa_tamanho" required>
+            <option value="">Escolha um tamanho</option>
+            <option value="PP">PP</option>
+            <option value="P">P</option>
+            <option value="M">M</option>
+            <option value="G">G</option>
+            <option value="GG">GG</option>
+        </select>
+            <br>
+            <br>
+        <div class="botoes">
+            <button class="botao_verde" type="submit">
+                Cadastrar Produto
+            </button>
+
+            <button class="botao_vermelho" type="reset">
+                Limpar Campos
+            </button>
+        </div>
+
+    </form>
+</div>
+
+    </form>
+</div>
+
+        </form>
+    </div>
+
+</body>
+</html>

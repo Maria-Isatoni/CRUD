@@ -1,0 +1,150 @@
+
+
+/* Fundo da página */
+body {
+    background-color: #5C4033;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Caixa principal */
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #F8F1E7;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.20);
+}
+
+/* Título */
+.container h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #5C4033;
+    font-size: 28px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Campos */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campo label,
+legend {
+    font-weight: bold;
+    color: #5C4033;
+    font-size: 15px;
+}
+
+/* Inputs e seleções */
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #D5C2AD;
+    border-radius: 7px;
+    background-color: #FFFCF7;
+    color: #4A3428;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+select:focus {
+    border-color: #A88765;
+}
+
+/* Opções de cor */
+fieldset.campo {
+    padding: 20px;
+    border: 1px solid #D5C2AD;
+    border-radius: 8px;
+    gap: 15px;
+}
+
+fieldset legend {
+    padding: 0 8px;
+}
+
+.opcao-cor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.opcao-cor input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    accent-color: #8B684E;
+}
+
+.opcao-cor label {
+    cursor: pointer;
+    font-weight: normal;
+}
+
+/* Botões */
+.botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.botoes button {
+    flex: 1;
+    padding: 14px 18px;
+    border: 1px solid #C5A98A;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botão cadastrar */
+.botao_verde {
+    background-color: #D8C0A3;
+    color: #4A3428;
+}
+
+.botao_verde:hover {
+    background-color: #C4A584;
+}
+
+/* Botão limpar */
+.botao_vermelho {
+    background-color: #E8D7C3;
+    color: #4A3428;
+}
+
+.botao_vermelho:hover {
+    background-color: #D2B99C;
+}
+
+/* Adaptação para celular */
+@media (max-width: 600px) {
+    .container {
+        margin: 20px auto;
+        padding: 25px 20px;
+    }
+
+    .botoes {
+        flex-direction: column;
+    }
+}
